@@ -16,7 +16,7 @@ Lenia is a continuous cellular automaton that creates beautiful, lifelike patter
 - Real-time FFT-based convolution using ESP-DSP library
 - Multiple color palettes (Viridis, Plasma, Fire, Ocean, Grayscale)
 - Interactive controls via GPIO buttons
-- 60x128 grid @ ~30+ FPS on ESP32-S3
+- 64x128 grid @ ~15+ FPS on ESP32-S3
 - RLE pattern decoder for loading complex lifeforms
 
 ## Hardware Requirements
